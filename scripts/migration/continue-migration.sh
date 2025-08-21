@@ -2,7 +2,7 @@
 
 # Continue migration from a specific issue number
 
-SOURCE_REPO="aaronsb/apptio-target-process-mcp"
+SOURCE_REPO="cprime-eftm/spm-mcp"
 TARGET_REPO="cprime-eftm/spm-mcp"
 ISSUE_MAP_FILE="/tmp/issue-migration-map.json"
 

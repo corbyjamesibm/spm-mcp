@@ -3,7 +3,7 @@
 # GitHub Issue Migration Script
 # Migrates issues from one repository to another with comments and metadata
 
-SOURCE_REPO="aaronsb/apptio-target-process-mcp"
+SOURCE_REPO="cprime-eftm/spm-mcp"
 TARGET_REPO="cprime-eftm/spm-mcp"
 ISSUE_MAP_FILE="/tmp/issue-migration-map.json"
 

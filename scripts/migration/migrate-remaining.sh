@@ -2,7 +2,7 @@
 
 # Migrate remaining issues with better error handling
 
-SOURCE_REPO="aaronsb/apptio-target-process-mcp"
+SOURCE_REPO="cprime-eftm/spm-mcp"
 TARGET_REPO="cprime-eftm/spm-mcp"
 ISSUE_MAP_FILE="/tmp/issue-migration-map.json"
 

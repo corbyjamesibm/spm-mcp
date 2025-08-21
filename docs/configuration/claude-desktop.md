@@ -78,29 +78,6 @@ This approach uses the Docker image and basic authentication:
 }
 ```
 
-### NPX Configuration
-
-This approach uses NPX to run directly from the npm registry:
-
-```json
-{
-  "mcpServers": {
-    "targetprocess": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@aaronsb/targetprocess-mcp"
-      ],
-      "env": {
-        "TP_DOMAIN": "your-company.tpondemand.com",
-        "TP_USERNAME": "your-username",
-        "TP_PASSWORD": "your-password"
-      }
-    }
-  }
-}
-```
-
 ## Basic Configuration with API Key
 
 ### Docker with API Key (Recommended)
@@ -121,26 +98,6 @@ API key authentication is more secure and recommended for production use:
         "-e",
         "TP_API_KEY",
         "ghcr.io/cprime-eftm/spm-mcp:latest"
-      ],
-      "env": {
-        "TP_DOMAIN": "your-company.tpondemand.com",
-        "TP_API_KEY": "your-api-key-here"
-      }
-    }
-  }
-}
-```
-
-### NPX with API Key
-
-```json
-{
-  "mcpServers": {
-    "targetprocess": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@aaronsb/targetprocess-mcp"
       ],
       "env": {
         "TP_DOMAIN": "your-company.tpondemand.com",
@@ -538,16 +495,10 @@ You can configure multiple Targetprocess instances or different role configurati
    npx --version
    ```
 
-2. **Clear NPX Cache**
+2. **Test Local Installation**
    ```bash
-   npx --clear-cache
-   ```
-
-3. **Test NPX Package**
-   ```bash
-   TP_DOMAIN=your-company.tpondemand.com \
-   TP_API_KEY=your-api-key \
-   npx -y @aaronsb/targetprocess-mcp
+   cd /path/to/spm-mcp
+   npm test
    ```
 
 ### Tool Execution Failures

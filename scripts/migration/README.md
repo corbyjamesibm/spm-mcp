@@ -70,7 +70,7 @@ For a complete migration, follow these steps:
 ## Configuration
 
 All scripts are configured to migrate from:
-- **Source:** `aaronsb/apptio-target-process-mcp`
+- **Source:** `cprime-eftm/spm-mcp`
 - **Target:** `cprime-eftm/spm-mcp`
 
 To migrate between different repositories, edit the `SOURCE_REPO` and `TARGET_REPO` variables at the top of each script.
