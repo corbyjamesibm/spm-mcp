@@ -42,7 +42,7 @@ Fill in the server details:
   TP_USERNAME
   -e
   TP_PASSWORD
-  ghcr.io/aaronsb/apptio-target-process-mcp:latest
+  ghcr.io/cprime-eftm/spm-mcp:latest
   ```
 - **Environment Variables**:
   - **TP_DOMAIN**: your-domain.tpondemand.com
@@ -87,7 +87,7 @@ If you prefer to edit the configuration file directly:
         "TP_USERNAME",
         "-e",
         "TP_PASSWORD",
-        "ghcr.io/aaronsb/apptio-target-process-mcp:latest"
+        "ghcr.io/cprime-eftm/spm-mcp:latest"
       ],
       "env": {
         "TP_DOMAIN": "your-domain.tpondemand.com",
@@ -146,7 +146,7 @@ For a simpler approach that doesn't require Docker:
       "command": "npx",
       "args": [
         "-y",
-        "https://github.com/aaronsb/apptio-target-process-mcp.git"
+        "https://github.com/cprime-eftm/spm-mcp.git"
       ],
       "env": {
         "TP_DOMAIN": "your-domain.tpondemand.com",
@@ -177,7 +177,7 @@ If you've installed the MCP server locally:
     "targetprocess": {
       "command": "node",
       "args": [
-        "/path/to/apptio-target-process-mcp/build/index.js"
+        "/path/to/spm-mcp/build/index.js"
       ],
       "env": {
         "TP_DOMAIN": "your-domain.tpondemand.com",
@@ -199,7 +199,7 @@ If using the provided scripts:
 {
   "mcpServers": {
     "targetprocess": {
-      "command": "/path/to/apptio-target-process-mcp/scripts/run-local.sh",
+      "command": "/path/to/spm-mcp/scripts/run-local.sh",
       "args": [],
       "autoApprove": [],
       "disabled": false

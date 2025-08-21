@@ -10,7 +10,7 @@ echo ""
 
 # Check if we're in the right directory
 if [ ! -f "package.json" ] || [ ! -f "src/server.ts" ]; then
-    echo "❌ Error: Please run this script from the root of the apptio-target-process-mcp directory"
+    echo "❌ Error: Please run this script from the root of the spm-mcp directory"
     exit 1
 fi
 

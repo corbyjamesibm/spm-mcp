@@ -69,7 +69,7 @@ This guide helps you diagnose and fix common issues with the Targetprocess MCP s
      -e TP_DOMAIN=your-domain.tpondemand.com \
      -e TP_USERNAME=your-username \
      -e TP_PASSWORD=your-password \
-     ghcr.io/aaronsb/apptio-target-process-mcp
+     ghcr.io/cprime-eftm/spm-mcp
    ```
 
 ## Authentication Issues
@@ -261,7 +261,7 @@ This guide helps you diagnose and fix common issues with the Targetprocess MCP s
            "TP_USERNAME",
            "-e",
            "TP_PASSWORD",
-           "ghcr.io/aaronsb/apptio-target-process-mcp:latest"
+           "ghcr.io/cprime-eftm/spm-mcp:latest"
          ],
          "env": {
            "TP_DOMAIN": "your-domain.tpondemand.com",
@@ -291,7 +291,7 @@ This guide helps you diagnose and fix common issues with the Targetprocess MCP s
 **Solutions:**
 1. Check Docker logs:
    ```bash
-   docker logs $(docker ps -q -f "ancestor=ghcr.io/aaronsb/apptio-target-process-mcp")
+   docker logs $(docker ps -q -f "ancestor=ghcr.io/cprime-eftm/spm-mcp")
    ```
 2. Increase Docker memory limit
 3. Update to the latest version of the MCP server
@@ -303,7 +303,7 @@ This guide helps you diagnose and fix common issues with the Targetprocess MCP s
 
 ```bash
 # Get the container ID
-docker ps | grep apptio-target-process-mcp
+docker ps | grep spm-mcp
 
 # View logs
 docker logs [container-id]
@@ -316,7 +316,7 @@ docker logs -f [container-id]
 
 ```bash
 # For local installations
-tail -f /tmp/apptio-target-process-mcp.log
+tail -f /tmp/spm-mcp.log
 ```
 
 ### Testing Direct API Access
@@ -338,7 +338,7 @@ docker run -i --rm \
   -e TP_USERNAME=your-username \
   -e TP_PASSWORD=your-password \
   -e LOG_LEVEL=debug \
-  ghcr.io/aaronsb/apptio-target-process-mcp
+  ghcr.io/cprime-eftm/spm-mcp
 
 # For local installations
 LOG_LEVEL=debug node build/index.js
@@ -391,7 +391,7 @@ LOG_LEVEL=debug node build/index.js
 
 If you're still experiencing issues:
 
-1. **Check GitHub Issues**: Look for similar issues in the [GitHub repository](https://github.com/aaronsb/apptio-target-process-mcp/issues)
+1. **Check GitHub Issues**: Look for similar issues in the [GitHub repository](https://github.com/cprime-eftm/spm-mcp/issues)
 2. **File a New Issue**: Create a new issue with detailed information:
    - Error message
    - Steps to reproduce

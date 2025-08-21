@@ -160,21 +160,21 @@ When configuring registry systems to pull from specific branches, use these URL 
 **HTTPS (Public Access)**
 ```bash
 # Clone a specific branch
-git clone -b smithery https://github.com/aaronsb/apptio-target-process-mcp.git
+git clone -b smithery https://github.com/cprime-eftm/spm-mcp.git
 
 # Direct branch URL for systems that need it
-https://github.com/aaronsb/apptio-target-process-mcp.git#smithery
-https://github.com/aaronsb/apptio-target-process-mcp.git#cprime
+https://github.com/cprime-eftm/spm-mcp.git#smithery
+https://github.com/cprime-eftm/spm-mcp.git#cprime
 ```
 
 **SSH (Authenticated Access)**
 ```bash
 # Clone a specific branch
-git clone -b smithery git@github.com:aaronsb/apptio-target-process-mcp.git
+git clone -b smithery git@github.com:aaronsb/spm-mcp.git
 
 # Direct branch URL
-git@github.com:aaronsb/apptio-target-process-mcp.git#smithery
-git@github.com:aaronsb/apptio-target-process-mcp.git#cprime
+git@github.com:aaronsb/spm-mcp.git#smithery
+git@github.com:aaronsb/spm-mcp.git#cprime
 ```
 
 ### Registry System URLs
@@ -183,20 +183,20 @@ Many MCP registry systems accept URLs in these formats:
 
 1. **GitHub URL with branch reference**:
    ```
-   https://github.com/aaronsb/apptio-target-process-mcp/tree/smithery
-   https://github.com/aaronsb/apptio-target-process-mcp/tree/cprime
+   https://github.com/cprime-eftm/spm-mcp/tree/smithery
+   https://github.com/cprime-eftm/spm-mcp/tree/cprime
    ```
 
 2. **Git URL with branch fragment**:
    ```
-   https://github.com/aaronsb/apptio-target-process-mcp.git#smithery
-   https://github.com/aaronsb/apptio-target-process-mcp.git#cprime
+   https://github.com/cprime-eftm/spm-mcp.git#smithery
+   https://github.com/cprime-eftm/spm-mcp.git#cprime
    ```
 
 3. **Raw file access** (for specific files):
    ```
-   https://raw.githubusercontent.com/aaronsb/apptio-target-process-mcp/smithery/smithery.yaml
-   https://raw.githubusercontent.com/aaronsb/apptio-target-process-mcp/cprime/cprime.yaml
+   https://raw.githubusercontent.com/aaronsb/spm-mcp/smithery/smithery.yaml
+   https://raw.githubusercontent.com/aaronsb/spm-mcp/cprime/cprime.yaml
    ```
 
 The exact format depends on what the registry system expects. Most modern systems support the `#branch` notation or allow you to specify the branch separately in their configuration.

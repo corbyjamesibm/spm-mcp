@@ -2,33 +2,33 @@
 # Each line is a file pattern followed by one or more owners.
 
 # Default owner for everything
-* @aaronsb
+* @cprime-eftm
 
 # API and core functionality
-/src/api/ @aaronsb
-/src/core/ @aaronsb
+/src/api/ @cprime-eftm
+/src/core/ @cprime-eftm
 
 # Entity definitions
-/src/entities/ @aaronsb
+/src/entities/ @cprime-eftm
 
 # MCP Tools
-/src/tools/ @aaronsb
+/src/tools/ @cprime-eftm
 
 # Semantic operations
-/src/operations/ @aaronsb
+/src/operations/ @cprime-eftm
 
 # Documentation
-/docs/ @aaronsb
-*.md @aaronsb
+/docs/ @cprime-eftm
+*.md @cprime-eftm
 
 # Configuration files
-/config/ @aaronsb
-/.github/ @aaronsb
+/config/ @cprime-eftm
+/.github/ @cprime-eftm
 
 # Registry configurations
-/mcp-registries/ @aaronsb
+/mcp-registries/ @cprime-eftm
 
 # Security-sensitive files
-SECURITY.md @aaronsb
-/src/utils/logger.ts @aaronsb
-/src/server.ts @aaronsb
+SECURITY.md @cprime-eftm
+/src/utils/logger.ts @cprime-eftm
+/src/server.ts @cprime-eftm

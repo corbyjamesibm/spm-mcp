@@ -20,7 +20,7 @@ To import the Targetprocess MCP Server as a toolkit:
 orchestrate toolkits import \
   --kind mcp \
   --name targetprocess \
-  --package-root /path/to/apptio-target-process-mcp \
+  --package-root /path/to/spm-mcp \
   --command '["node", "build/index.js"]' \
   --tools "*"
 ```
@@ -41,7 +41,7 @@ You can also use a simple string format for the command:
 orchestrate toolkits import \
   --kind mcp \
   --name targetprocess \
-  --package-root /path/to/apptio-target-process-mcp \
+  --package-root /path/to/spm-mcp \
   --command 'node build/index.js' \
   --tools "*"
 ```
@@ -71,7 +71,7 @@ If you have a Targetprocess connection configured in watsonx Orchestrate:
 orchestrate toolkits import \
   --kind mcp \
   --name targetprocess \
-  --package-root /path/to/apptio-target-process-mcp \
+  --package-root /path/to/spm-mcp \
   --command '["node", "build/index.js"]' \
   --tools "*" \
   --app-id "your_targetprocess_app_id"
@@ -105,7 +105,7 @@ To import only specific tools instead of all:
 orchestrate toolkits import \
   --kind mcp \
   --name targetprocess \
-  --package-root /path/to/apptio-target-process-mcp \
+  --package-root /path/to/spm-mcp \
   --command '["node", "build/index.js"]' \
   --tools "search_entities,get_entity"
 ```
@@ -124,7 +124,7 @@ To update the toolkit with new settings or after code changes:
    orchestrate toolkits import \
      --kind mcp \
      --name targetprocess \
-     --package-root /path/to/apptio-target-process-mcp \
+     --package-root /path/to/spm-mcp \
      --command '["node", "build/index.js"]' \
      --tools "*"
    ```
@@ -137,7 +137,7 @@ To update the toolkit with new settings or after code changes:
 
 Ensure the project is built before importing:
 ```bash
-cd /path/to/apptio-target-process-mcp
+cd /path/to/spm-mcp
 npm install
 npm run build
 ```

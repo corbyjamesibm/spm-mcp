@@ -76,16 +76,16 @@ else
     DOCKER_CMD="$DOCKER_CMD -e TP_USERNAME=$TP_USERNAME -e TP_PASSWORD=$TP_PASSWORD"
 fi
 
-DOCKER_CMD="$DOCKER_CMD apptio-target-process-mcp:local"
+DOCKER_CMD="$DOCKER_CMD spm-mcp:local"
 
 # Check if Docker image exists
-if ! docker images | grep -q "apptio-target-process-mcp.*local"; then
-    echo "❌ Error: Docker image 'apptio-target-process-mcp:local' not found"
+if ! docker images | grep -q "spm-mcp.*local"; then
+    echo "❌ Error: Docker image 'spm-mcp:local' not found"
     echo ""
     echo "💡 Hints:"
     echo "  • Run './scripts/docker-build.sh' to build the image"
     echo "  • Check if the build completed successfully"
-    echo "  • Look for build logs in /tmp/apptio-target-process-mcp/"
+    echo "  • Look for build logs in /tmp/spm-mcp/"
     exit 1
 fi
 

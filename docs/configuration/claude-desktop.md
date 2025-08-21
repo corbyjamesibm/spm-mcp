@@ -66,7 +66,7 @@ This approach uses the Docker image and basic authentication:
         "TP_USERNAME",
         "-e",
         "TP_PASSWORD",
-        "ghcr.io/aaronsb/apptio-target-process-mcp:latest"
+        "ghcr.io/cprime-eftm/spm-mcp:latest"
       ],
       "env": {
         "TP_DOMAIN": "your-company.tpondemand.com",
@@ -120,7 +120,7 @@ API key authentication is more secure and recommended for production use:
         "TP_DOMAIN",
         "-e",
         "TP_API_KEY",
-        "ghcr.io/aaronsb/apptio-target-process-mcp:latest"
+        "ghcr.io/cprime-eftm/spm-mcp:latest"
       ],
       "env": {
         "TP_DOMAIN": "your-company.tpondemand.com",
@@ -203,7 +203,7 @@ Adds specialized tools for task management, bug tracking, and time logging:
         "TP_USER_ID",
         "-e",
         "TP_USER_EMAIL",
-        "ghcr.io/aaronsb/apptio-target-process-mcp:latest"
+        "ghcr.io/cprime-eftm/spm-mcp:latest"
       ],
       "env": {
         "TP_DOMAIN": "your-company.tpondemand.com",
@@ -240,7 +240,7 @@ Adds specialized tools for project oversight, planning, and team management:
         "TP_USER_ID",
         "-e",
         "TP_USER_EMAIL",
-        "ghcr.io/aaronsb/apptio-target-process-mcp:latest"
+        "ghcr.io/cprime-eftm/spm-mcp:latest"
       ],
       "env": {
         "TP_DOMAIN": "your-company.tpondemand.com",
@@ -277,7 +277,7 @@ Adds specialized tools for test management, bug reporting, and quality assurance
         "TP_USER_ID",
         "-e",
         "TP_USER_EMAIL",
-        "ghcr.io/aaronsb/apptio-target-process-mcp:latest"
+        "ghcr.io/cprime-eftm/spm-mcp:latest"
       ],
       "env": {
         "TP_DOMAIN": "your-company.tpondemand.com",
@@ -314,7 +314,7 @@ Adds specialized tools for backlog management, story planning, and stakeholder c
         "TP_USER_ID",
         "-e",
         "TP_USER_EMAIL",
-        "ghcr.io/aaronsb/apptio-target-process-mcp:latest"
+        "ghcr.io/cprime-eftm/spm-mcp:latest"
       ],
       "env": {
         "TP_DOMAIN": "your-company.tpondemand.com",
@@ -355,7 +355,7 @@ This example shows a complete configuration with all available options:
         "TP_USER_EMAIL",
         "-e",
         "MCP_STRICT_MODE",
-        "ghcr.io/aaronsb/apptio-target-process-mcp:latest"
+        "ghcr.io/cprime-eftm/spm-mcp:latest"
       ],
       "env": {
         "TP_DOMAIN": "your-company.tpondemand.com",
@@ -386,7 +386,7 @@ For local development when you've built the project locally:
     "targetprocess": {
       "command": "node",
       "args": [
-        "/path/to/apptio-target-process-mcp/build/index.js"
+        "/path/to/spm-mcp/build/index.js"
       ],
       "env": {
         "TP_DOMAIN": "your-company.tpondemand.com",
@@ -395,7 +395,7 @@ For local development when you've built the project locally:
         "TP_USER_ID": "12345",
         "TP_USER_EMAIL": "developer@company.com"
       },
-      "cwd": "/path/to/apptio-target-process-mcp"
+      "cwd": "/path/to/spm-mcp"
     }
   }
 }
@@ -415,7 +415,7 @@ You can configure multiple Targetprocess instances or different role configurati
         "-e", "TP_DOMAIN",
         "-e", "TP_API_KEY",
         "-e", "TP_USER_ROLE",
-        "ghcr.io/aaronsb/apptio-target-process-mcp:latest"
+        "ghcr.io/cprime-eftm/spm-mcp:latest"
       ],
       "env": {
         "TP_DOMAIN": "dev-company.tpondemand.com",
@@ -430,7 +430,7 @@ You can configure multiple Targetprocess instances or different role configurati
         "-e", "TP_DOMAIN",
         "-e", "TP_API_KEY",
         "-e", "TP_USER_ROLE",
-        "ghcr.io/aaronsb/apptio-target-process-mcp:latest"
+        "ghcr.io/cprime-eftm/spm-mcp:latest"
       ],
       "env": {
         "TP_DOMAIN": "prod-company.tpondemand.com",
@@ -512,7 +512,7 @@ You can configure multiple Targetprocess instances or different role configurati
 
 2. **Check Image Availability**
    ```bash
-   docker pull ghcr.io/aaronsb/apptio-target-process-mcp:latest
+   docker pull ghcr.io/cprime-eftm/spm-mcp:latest
    ```
 
 3. **Test Container Manually**
@@ -520,7 +520,7 @@ You can configure multiple Targetprocess instances or different role configurati
    docker run -it --rm \
      -e TP_DOMAIN=your-company.tpondemand.com \
      -e TP_API_KEY=your-api-key \
-     ghcr.io/aaronsb/apptio-target-process-mcp:latest
+     ghcr.io/cprime-eftm/spm-mcp:latest
    ```
 
 ### NPX Issues

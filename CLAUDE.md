@@ -26,7 +26,7 @@ npm run test
 # Run a single test file
 npm test -- src/__tests__/targetprocess.test.ts
 
-# Build Docker image (quiet mode - logs to /tmp/apptio-target-process-mcp/)
+# Build Docker image (quiet mode - logs to /tmp/spm-mcp/)
 ./scripts/docker-build.sh
 
 # Build Docker image with verbose output
@@ -232,7 +232,7 @@ For development setup with Claude Code:
 ./scripts/dev-setup.sh
 
 # Manual add to local project
-claude mcp add targetprocess node ./build/index.js \
+claude mcp add spm-mcp node ./build/index.js \
   -e TP_DOMAIN=your-domain.tpondemand.com \
   -e TP_USERNAME=your-username \
   -e TP_PASSWORD=your-password
@@ -283,7 +283,7 @@ The MCP server can be imported as a toolkit in IBM watsonx Orchestrate:
 orchestrate toolkits import \
   --kind mcp \
   --name targetprocess \
-  --package-root /path/to/apptio-target-process-mcp \
+  --package-root /path/to/spm-mcp \
   --command '["node", "build/index.js"]' \
   --tools "*"
 
@@ -291,7 +291,7 @@ orchestrate toolkits import \
 orchestrate toolkits import \
   --kind mcp \
   --name targetprocess \
-  --package-root /path/to/apptio-target-process-mcp \
+  --package-root /path/to/spm-mcp \
   --command '["node", "build/index.js"]' \
   --tools "search_entities,get_entity"
 
@@ -299,7 +299,7 @@ orchestrate toolkits import \
 orchestrate toolkits import \
   --kind mcp \
   --name targetprocess \
-  --package-root /path/to/apptio-target-process-mcp \
+  --package-root /path/to/spm-mcp \
   --command '["node", "build/index.js"]' \
   --tools "*" \
   --app-id "your_targetprocess_app_id"

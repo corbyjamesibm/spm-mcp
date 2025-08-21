@@ -21,7 +21,7 @@ docker run -i --rm \
   -e TP_DOMAIN=your-domain.tpondemand.com \
   -e TP_USERNAME=your-username \
   -e TP_PASSWORD=your-password \
-  ghcr.io/aaronsb/apptio-target-process-mcp
+  ghcr.io/cprime-eftm/spm-mcp
 ```
 
 ### Local Development Setup
@@ -30,8 +30,8 @@ For development or customization:
 
 1. Clone the repository:
    ```bash
-   git clone --recursive https://github.com/aaronsb/apptio-target-process-mcp.git
-   cd apptio-target-process-mcp
+   git clone --recursive https://github.com/cprime-eftm/spm-mcp.git
+   cd spm-mcp
    ```
 
 2. Install dependencies:

@@ -24,8 +24,8 @@ To set up a development environment:
 
 1. **Clone the repository recursively**:
    ```bash
-   git clone --recursive https://github.com/aaronsb/apptio-target-process-mcp.git
-   cd apptio-target-process-mcp
+   git clone --recursive https://github.com/cprime-eftm/spm-mcp.git
+   cd spm-mcp
    ```
 
 2. **Install dependencies**:

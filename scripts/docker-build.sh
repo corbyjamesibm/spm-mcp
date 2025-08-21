@@ -26,7 +26,7 @@ while [[ "$#" -gt 0 ]]; do
 done
 
 # Create temp directory for logs if it doesn't exist
-TEMP_DIR="/tmp/apptio-target-process-mcp"
+TEMP_DIR="/tmp/spm-mcp"
 mkdir -p "$TEMP_DIR"
 
 # Setup colored output
@@ -99,7 +99,7 @@ run_step "Building TypeScript" "build" "npm run build" || exit 1
 # Build Docker image
 echo "→ Building Docker image..."
 if [ "$VERBOSE" = true ]; then
-    if docker build -t apptio-target-process-mcp:local .; then
+    if docker build -t spm-mcp:local .; then
         echo -e "${GREEN}${CHECK_MARK} Docker build successful${NC}"
     else
         echo -e "${RED}${X_MARK} Docker build failed${NC}"
@@ -107,7 +107,7 @@ if [ "$VERBOSE" = true ]; then
     fi
 else
     DOCKER_LOG="$TEMP_DIR/docker-build.log"
-    if docker build -t apptio-target-process-mcp:local . > "$DOCKER_LOG" 2>&1; then
+    if docker build -t spm-mcp:local . > "$DOCKER_LOG" 2>&1; then
         echo -e "${GREEN}${CHECK_MARK} Docker build successful${NC} (log: $DOCKER_LOG)"
         check_log_size "$DOCKER_LOG"
     else
@@ -117,4 +117,4 @@ else
     fi
 fi
 
-echo -e "\n${GREEN}Build complete!${NC} Image tagged as apptio-target-process-mcp:local"
+echo -e "\n${GREEN}Build complete!${NC} Image tagged as spm-mcp:local"

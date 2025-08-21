@@ -34,10 +34,10 @@ This comprehensive guide explains how to integrate the Targetprocess MCP Server 
 The official Docker image is available from GitHub Container Registry:
 ```bash
 # Pull the latest stable version
-docker pull ghcr.io/aaronsb/apptio-target-process-mcp:latest
+docker pull ghcr.io/cprime-eftm/spm-mcp:latest
 
 # Verify image is available
-docker images | grep apptio-target-process-mcp
+docker images | grep spm-mcp
 ```
 
 ## Quick Start Examples
@@ -48,7 +48,7 @@ docker images | grep apptio-target-process-mcp
 docker run -it --rm \
   -e TP_DOMAIN=your-company.tpondemand.com \
   -e TP_API_KEY=your-api-key-here \
-  ghcr.io/aaronsb/apptio-target-process-mcp:latest
+  ghcr.io/cprime-eftm/spm-mcp:latest
 ```
 
 ### Basic Setup with Username/Password
@@ -58,7 +58,7 @@ docker run -it --rm \
   -e TP_DOMAIN=your-company.tpondemand.com \
   -e TP_USERNAME=your-username \
   -e TP_PASSWORD=your-password \
-  ghcr.io/aaronsb/apptio-target-process-mcp:latest
+  ghcr.io/cprime-eftm/spm-mcp:latest
 ```
 
 ### Developer Role Configuration
@@ -70,7 +70,7 @@ docker run -it --rm \
   -e TP_USER_ROLE=developer \
   -e TP_USER_ID=12345 \
   -e TP_USER_EMAIL=dev@company.com \
-  ghcr.io/aaronsb/apptio-target-process-mcp:latest
+  ghcr.io/cprime-eftm/spm-mcp:latest
 ```
 
 ## Authentication Methods
@@ -92,7 +92,7 @@ API key authentication is more secure and reliable than username/password combin
 docker run -it --rm \
   -e TP_DOMAIN=company.tpondemand.com \
   -e TP_API_KEY=abc123def456789... \
-  ghcr.io/aaronsb/apptio-target-process-mcp:latest
+  ghcr.io/cprime-eftm/spm-mcp:latest
 ```
 
 ### Username/Password Authentication
@@ -105,7 +105,7 @@ docker run -it --rm \
   -e TP_DOMAIN=company.tpondemand.com \
   -e TP_USERNAME=john.doe \
   -e TP_PASSWORD=your-secure-password \
-  ghcr.io/aaronsb/apptio-target-process-mcp:latest
+  ghcr.io/cprime-eftm/spm-mcp:latest
 ```
 
 ### Environment File Support
@@ -131,7 +131,7 @@ TP_USER_EMAIL=dev@company.com
 **Run with environment file:**
 ```bash
 docker run -it --rm --env-file .env \
-  ghcr.io/aaronsb/apptio-target-process-mcp:latest
+  ghcr.io/cprime-eftm/spm-mcp:latest
 ```
 
 ## Role Configuration
@@ -180,7 +180,7 @@ docker run -it --rm \
   -e TP_USER_ROLE=developer \
   -e TP_USER_ID=12345 \
   -e TP_USER_EMAIL=developer@company.com \
-  ghcr.io/aaronsb/apptio-target-process-mcp:latest
+  ghcr.io/cprime-eftm/spm-mcp:latest
 ```
 
 #### Project Manager Role (`TP_USER_ROLE=project-manager`)
@@ -201,7 +201,7 @@ docker run -it --rm \
   -e TP_USER_ROLE=project-manager \
   -e TP_USER_ID=67890 \
   -e TP_USER_EMAIL=pm@company.com \
-  ghcr.io/aaronsb/apptio-target-process-mcp:latest
+  ghcr.io/cprime-eftm/spm-mcp:latest
 ```
 
 #### Tester Role (`TP_USER_ROLE=tester`)
@@ -222,7 +222,7 @@ docker run -it --rm \
   -e TP_USER_ROLE=tester \
   -e TP_USER_ID=11111 \
   -e TP_USER_EMAIL=tester@company.com \
-  ghcr.io/aaronsb/apptio-target-process-mcp:latest
+  ghcr.io/cprime-eftm/spm-mcp:latest
 ```
 
 #### Product Owner Role (`TP_USER_ROLE=product-owner`)
@@ -243,7 +243,7 @@ docker run -it --rm \
   -e TP_USER_ROLE=product-owner \
   -e TP_USER_ID=22222 \
   -e TP_USER_EMAIL=po@company.com \
-  ghcr.io/aaronsb/apptio-target-process-mcp:latest
+  ghcr.io/cprime-eftm/spm-mcp:latest
 ```
 
 ## Docker Run Examples
@@ -256,7 +256,7 @@ For testing and exploration:
 docker run -it --rm \
   -e TP_DOMAIN=company.tpondemand.com \
   -e TP_API_KEY=your-api-key \
-  ghcr.io/aaronsb/apptio-target-process-mcp:latest
+  ghcr.io/cprime-eftm/spm-mcp:latest
 ```
 
 ### Named Container for Persistent Use
@@ -269,7 +269,7 @@ docker run -d --name targetprocess-mcp \
   -e TP_API_KEY=your-api-key \
   -e TP_USER_ROLE=developer \
   -e TP_USER_ID=12345 \
-  ghcr.io/aaronsb/apptio-target-process-mcp:latest
+  ghcr.io/cprime-eftm/spm-mcp:latest
 
 # Connect to the running container
 docker attach targetprocess-mcp
@@ -287,7 +287,7 @@ Mount local configuration files:
 docker run -it --rm \
   -v $(pwd)/config:/app/config:ro \
   -e CONFIG_PATH=/app/config/targetprocess-production.json \
-  ghcr.io/aaronsb/apptio-target-process-mcp:latest
+  ghcr.io/cprime-eftm/spm-mcp:latest
 ```
 
 ### Network Configuration
@@ -299,7 +299,7 @@ docker run -it --rm \
   --network my-custom-network \
   -e TP_DOMAIN=company.tpondemand.com \
   -e TP_API_KEY=your-api-key \
-  ghcr.io/aaronsb/apptio-target-process-mcp:latest
+  ghcr.io/cprime-eftm/spm-mcp:latest
 ```
 
 ### Resource Limits
@@ -312,7 +312,7 @@ docker run -it --rm \
   --cpus=1.0 \
   -e TP_DOMAIN=company.tpondemand.com \
   -e TP_API_KEY=your-api-key \
-  ghcr.io/aaronsb/apptio-target-process-mcp:latest
+  ghcr.io/cprime-eftm/spm-mcp:latest
 ```
 
 ## Docker Compose Examples
@@ -325,7 +325,7 @@ version: '3.8'
 
 services:
   targetprocess-mcp:
-    image: ghcr.io/aaronsb/apptio-target-process-mcp:latest
+    image: ghcr.io/cprime-eftm/spm-mcp:latest
     environment:
       - TP_DOMAIN=company.tpondemand.com
       - TP_API_KEY=your-api-key-here
@@ -348,7 +348,7 @@ version: '3.8'
 
 services:
   targetprocess-dev:
-    image: ghcr.io/aaronsb/apptio-target-process-mcp:latest
+    image: ghcr.io/cprime-eftm/spm-mcp:latest
     environment:
       - TP_DOMAIN=company.tpondemand.com
       - TP_API_KEY=${DEV_API_KEY}
@@ -360,7 +360,7 @@ services:
     container_name: tp-mcp-dev
 
   targetprocess-pm:
-    image: ghcr.io/aaronsb/apptio-target-process-mcp:latest
+    image: ghcr.io/cprime-eftm/spm-mcp:latest
     environment:
       - TP_DOMAIN=company.tpondemand.com
       - TP_API_KEY=${PM_API_KEY}
@@ -392,7 +392,7 @@ version: '3.8'
 
 services:
   targetprocess-mcp:
-    image: ghcr.io/aaronsb/apptio-target-process-mcp:latest
+    image: ghcr.io/cprime-eftm/spm-mcp:latest
     environment:
       - TP_DOMAIN=${TP_DOMAIN}
       - TP_API_KEY=${TP_API_KEY}
@@ -467,8 +467,8 @@ TP_USER_EMAIL=pm@company.com
 
 ```bash
 # Clone the repository
-git clone https://github.com/aaronsb/apptio-target-process-mcp.git
-cd apptio-target-process-mcp
+git clone https://github.com/cprime-eftm/spm-mcp.git
+cd spm-mcp
 
 # Build the Docker image (quiet mode)
 ./scripts/docker-build.sh
@@ -499,7 +499,7 @@ You can customize the Dockerfile for specific needs:
 
 ```dockerfile
 # Custom Dockerfile extending the base
-FROM ghcr.io/aaronsb/apptio-target-process-mcp:latest
+FROM ghcr.io/cprime-eftm/spm-mcp:latest
 
 # Add custom configuration
 COPY custom-config.json /app/config/
@@ -519,21 +519,21 @@ ENTRYPOINT ["custom-entrypoint.sh"]
 
 **Symptoms:**
 ```bash
-Error response from daemon: pull access denied for ghcr.io/aaronsb/apptio-target-process-mcp, repository does not exist or may require 'docker login'
+Error response from daemon: pull access denied for ghcr.io/cprime-eftm/spm-mcp, repository does not exist or may require 'docker login'
 ```
 
 **Solutions:**
 1. **Check image name and tag:**
    ```bash
    # Verify the correct image name
-   docker pull ghcr.io/aaronsb/apptio-target-process-mcp:latest
+   docker pull ghcr.io/cprime-eftm/spm-mcp:latest
    ```
 
 2. **Try alternative registries:**
    ```bash
    # If GitHub Container Registry is unavailable, build locally
-   git clone https://github.com/aaronsb/apptio-target-process-mcp.git
-   cd apptio-target-process-mcp
+   git clone https://github.com/cprime-eftm/spm-mcp.git
+   cd spm-mcp
    ./scripts/docker-build.sh
    ```
 
@@ -568,7 +568,7 @@ Error response from daemon: pull access denied for ghcr.io/aaronsb/apptio-target
      -e TP_DOMAIN=company.tpondemand.com \
      -e TP_API_KEY=your-api-key \
      -e DEBUG=* \
-     ghcr.io/aaronsb/apptio-target-process-mcp:latest
+     ghcr.io/cprime-eftm/spm-mcp:latest
    ```
 
 #### Permission Errors
@@ -607,13 +607,13 @@ Error response from daemon: pull access denied for ghcr.io/aaronsb/apptio-target
      --cpus=1.0 \
      -e TP_DOMAIN=company.tpondemand.com \
      -e TP_API_KEY=your-api-key \
-     ghcr.io/aaronsb/apptio-target-process-mcp:latest
+     ghcr.io/cprime-eftm/spm-mcp:latest
    ```
 
 2. **Check network connectivity:**
    ```bash
    # Test from within container
-   docker run -it --rm ghcr.io/aaronsb/apptio-target-process-mcp:latest bash
+   docker run -it --rm ghcr.io/cprime-eftm/spm-mcp:latest bash
    # Inside container:
    ping company.tpondemand.com
    ```
@@ -654,7 +654,7 @@ Error response from daemon: pull access denied for ghcr.io/aaronsb/apptio-target
      -e TP_USER_ROLE=developer \
      -e TP_USER_ID=12345 \
      -e TP_USER_EMAIL=dev@company.com \
-     ghcr.io/aaronsb/apptio-target-process-mcp:latest
+     ghcr.io/cprime-eftm/spm-mcp:latest
    ```
 
 ### Debug Mode
@@ -667,14 +667,14 @@ docker run -it --rm \
   -e TP_DOMAIN=company.tpondemand.com \
   -e TP_API_KEY=your-api-key \
   -e DEBUG=* \
-  ghcr.io/aaronsb/apptio-target-process-mcp:latest
+  ghcr.io/cprime-eftm/spm-mcp:latest
 
 # Enable specific debug categories
 docker run -it --rm \
   -e TP_DOMAIN=company.tpondemand.com \
   -e TP_API_KEY=your-api-key \
   -e DEBUG=mcp:*,targetprocess:* \
-  ghcr.io/aaronsb/apptio-target-process-mcp:latest
+  ghcr.io/cprime-eftm/spm-mcp:latest
 ```
 
 ### Health Checks
@@ -766,7 +766,7 @@ docker exec targetprocess-mcp node -e "
    docker run -d --name tp-mcp-dev \
      -e TP_DOMAIN=dev.tpondemand.com \
      -e TP_API_KEY=dev-key \
-     ghcr.io/aaronsb/apptio-target-process-mcp:latest
+     ghcr.io/cprime-eftm/spm-mcp:latest
    ```
 
 2. **Volume mount for configuration:**
@@ -774,19 +774,19 @@ docker exec targetprocess-mcp node -e "
    docker run -it --rm \
      -v $(pwd)/config:/app/config:ro \
      -e CONFIG_PATH=/app/config/development.json \
-     ghcr.io/aaronsb/apptio-target-process-mcp:latest
+     ghcr.io/cprime-eftm/spm-mcp:latest
    ```
 
 3. **Use different tags for environments:**
    ```bash
    # Development
-   ghcr.io/aaronsb/apptio-target-process-mcp:dev
+   ghcr.io/cprime-eftm/spm-mcp:dev
    
    # Staging
-   ghcr.io/aaronsb/apptio-target-process-mcp:staging
+   ghcr.io/cprime-eftm/spm-mcp:staging
    
    # Production
-   ghcr.io/aaronsb/apptio-target-process-mcp:latest
+   ghcr.io/cprime-eftm/spm-mcp:latest
    ```
 
 ### Production Deployment
@@ -794,7 +794,7 @@ docker exec targetprocess-mcp node -e "
 1. **Use specific image versions:**
    ```yaml
    # Instead of 'latest'
-   image: ghcr.io/aaronsb/apptio-target-process-mcp:v0.10.0
+   image: ghcr.io/cprime-eftm/spm-mcp:v0.10.0
    ```
 
 2. **Implement logging:**
@@ -830,7 +830,7 @@ docker exec targetprocess-mcp node -e "
            "run", "-i", "--rm",
            "-e", "TP_DOMAIN",
            "-e", "TP_API_KEY",
-           "ghcr.io/aaronsb/apptio-target-process-mcp:latest"
+           "ghcr.io/cprime-eftm/spm-mcp:latest"
          ],
          "env": {
            "TP_DOMAIN": "company.tpondemand.com",
@@ -844,7 +844,7 @@ docker exec targetprocess-mcp node -e "
 2. **Configure for Claude Code:**
    ```bash
    claude mcp add targetprocess docker \
-     --image ghcr.io/aaronsb/apptio-target-process-mcp:latest \
+     --image ghcr.io/cprime-eftm/spm-mcp:latest \
      -e TP_DOMAIN=company.tpondemand.com \
      -e TP_API_KEY=your-api-key
    ```

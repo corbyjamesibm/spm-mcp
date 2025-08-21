@@ -9,7 +9,7 @@ This guide explains how to run the Targetprocess MCP directly from the command l
 The MCP server communicates via standard input/output (stdio), making it ideal for integration with AI assistants. To run it using npx:
 
 ```bash
-npx -y https://github.com/aaronsb/apptio-target-process-mcp.git
+npx -y https://github.com/cprime-eftm/spm-mcp.git
 ```
 
 > **Note:** The server runs in the foreground and expects communication via stdin/stdout. For normal usage, you'll typically use this with an AI assistant that manages the communication.
@@ -27,18 +27,18 @@ When using the npx method, you have several options for configuration:
    export TP_DOMAIN=your-domain.tpondemand.com
    export TP_USERNAME=your-username
    export TP_PASSWORD=your-password
-   npx -y https://github.com/aaronsb/apptio-target-process-mcp.git
+   npx -y https://github.com/cprime-eftm/spm-mcp.git
    ```
 
    Or, more simply on one line:
 
    ```bash
-   TP_DOMAIN=your-domain.tpondemand.com TP_USERNAME=your-username TP_PASSWORD=your-password npx -y https://github.com/aaronsb/apptio-target-process-mcp.git
+   TP_DOMAIN=your-domain.tpondemand.com TP_USERNAME=your-username TP_PASSWORD=your-password npx -y https://github.com/cprime-eftm/spm-mcp.git
    ```
 
    For API key authentication:
    ```bash
-   TP_DOMAIN=your-domain.tpondemand.com TP_API_KEY=your-api-key npx -y https://github.com/aaronsb/apptio-target-process-mcp.git
+   TP_DOMAIN=your-domain.tpondemand.com TP_API_KEY=your-api-key npx -y https://github.com/cprime-eftm/spm-mcp.git
    ```
 
 2. **Configuration File**:
@@ -65,7 +65,7 @@ To use npx with Claude Desktop:
       "command": "npx",
       "args": [
         "-y",
-        "https://github.com/aaronsb/apptio-target-process-mcp.git"
+        "https://github.com/cprime-eftm/spm-mcp.git"
       ],
       "env": {
         "TP_DOMAIN": "your-domain.tpondemand.com",
@@ -90,7 +90,7 @@ For command-line MCP clients like Cline:
       "command": "npx",
       "args": [
         "-y",
-        "https://github.com/aaronsb/apptio-target-process-mcp.git"
+        "https://github.com/cprime-eftm/spm-mcp.git"
       ],
       "env": {
         "TP_DOMAIN": "your-domain.tpondemand.com",
@@ -109,7 +109,7 @@ For command-line MCP clients like Cline:
 If you prefer to install the package locally:
 
 ```bash
-npm install -g https://github.com/aaronsb/apptio-target-process-mcp.git
+npm install -g https://github.com/cprime-eftm/spm-mcp.git
 ```
 
 Then run it:
@@ -129,7 +129,7 @@ docker run -i --rm \
   -e TP_DOMAIN=your-domain.tpondemand.com \
   -e TP_USERNAME=your-username \
   -e TP_PASSWORD=your-password \
-  ghcr.io/aaronsb/apptio-target-process-mcp
+  ghcr.io/cprime-eftm/spm-mcp
 ```
 
 ## Configuration File Format

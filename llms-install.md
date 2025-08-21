@@ -19,7 +19,7 @@ This guide provides detailed instructions for AI assistants like Cline to help u
 ### 1. Pull the Docker Image
 
 ```bash
-docker pull ghcr.io/aaronsb/apptio-target-process-mcp:latest
+docker pull ghcr.io/cprime-eftm/spm-mcp:latest
 ```
 
 ### 2. Configure Your AI Assistant
@@ -45,7 +45,7 @@ Edit: `~/.config/Code/User/globalStorage/saoudrizwan.claude-dev/settings/cline_m
         "TP_USERNAME",
         "-e",
         "TP_PASSWORD",
-        "ghcr.io/aaronsb/apptio-target-process-mcp:latest"
+        "ghcr.io/cprime-eftm/spm-mcp:latest"
       ],
       "env": {
         "TP_DOMAIN": "your-domain.tpondemand.com",
@@ -78,7 +78,7 @@ Edit: `~/.config/Claude/claude_desktop_config.json` (Linux/Mac) or `%APPDATA%\Cl
         "TP_USERNAME",
         "-e",
         "TP_PASSWORD",
-        "ghcr.io/aaronsb/apptio-target-process-mcp:latest"
+        "ghcr.io/cprime-eftm/spm-mcp:latest"
       ],
       "env": {
         "TP_DOMAIN": "your-domain.tpondemand.com",
@@ -111,7 +111,7 @@ Edit: `~/.config/goose/config.json` (Linux/Mac) or `%APPDATA%\goose\config.json`
         "TP_USERNAME",
         "-e",
         "TP_PASSWORD",
-        "ghcr.io/aaronsb/apptio-target-process-mcp:latest"
+        "ghcr.io/cprime-eftm/spm-mcp:latest"
       ],
       "env": {
         "TP_DOMAIN": "your-domain.tpondemand.com",
@@ -160,8 +160,8 @@ If you prefer to run the MCP server locally without Docker:
 
 1. Clone the repository recursively:
 ```bash
-git clone --recursive https://github.com/aaronsb/apptio-target-process-mcp.git
-cd apptio-target-process-mcp
+git clone --recursive https://github.com/cprime-eftm/spm-mcp.git
+cd spm-mcp
 ```
 
 2. Install dependencies:
@@ -198,7 +198,7 @@ npm run build
     "targetprocess": {
       "command": "node",
       "args": [
-        "/path/to/apptio-target-process-mcp/build/index.js"
+        "/path/to/spm-mcp/build/index.js"
       ],
       "autoApprove": [],
       "disabled": false
@@ -223,7 +223,7 @@ npm run build
    - Solution: Test your credentials by logging into the Targetprocess web interface
 
 3. **Docker Image Not Found**
-   - Run `docker pull ghcr.io/aaronsb/apptio-target-process-mcp:latest` to manually pull the image
+   - Run `docker pull ghcr.io/cprime-eftm/spm-mcp:latest` to manually pull the image
    - Check your internet connection
    - Solution: Verify Docker is running with `docker --version`
 
@@ -237,7 +237,7 @@ If you encounter issues:
 
 1. Check the Docker logs:
    ```bash
-   docker logs $(docker ps | grep apptio-target-process-mcp | awk '{print $1}')
+   docker logs $(docker ps | grep spm-mcp | awk '{print $1}')
    ```
 
 2. File an issue on GitHub with:

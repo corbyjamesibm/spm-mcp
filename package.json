@@ -1,13 +1,13 @@
 {
-  "name": "@aaronsb/targetprocess-mcp",
+  "name": "@cprime/spm-mcp",
   "version": "0.10.0",
   "description": "Model Context Protocol server for Targetprocess project management platform",
-  "author": "Aaron Bockelie <aaronsb@gmail.com> (https://github.com/aaronsb)",
+  "author": "Cprime Artificial Intelligence",
   "repository": {
     "type": "git",
-    "url": "https://github.com/aaronsb/apptio-target-process-mcp.git"
+    "url": "https://github.com/cprime-eftm/spm-mcp.git"
   },
-  "license": "MIT",
+  "license": "PROPRIETARY",
   "keywords": [
     "targetprocess",
     "mcp",

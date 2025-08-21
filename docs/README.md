@@ -193,7 +193,7 @@ This project is NOT just another API wrapper! We implement **SEMANTIC OPERATIONS
 4. [Enterprise Use Cases](use-cases/enterprise-use-cases.md)
 
 ## Support and Community
-- Issues and feature requests: [GitHub Issues](https://github.com/aaronsb/apptio-target-process-mcp/issues)
+- Issues and feature requests: [GitHub Issues](https://github.com/cprime-eftm/spm-mcp/issues)
 - Documentation improvements welcome via pull requests
 - See [CONTRIBUTING.md](../CONTRIBUTING.md) for contributing guidelines
 

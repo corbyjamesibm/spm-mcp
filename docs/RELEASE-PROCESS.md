@@ -12,7 +12,7 @@ The automatic release system was thoroughly tested and validated through:
 3. **Branch protection compatibility**: Works with protected main branch
 4. **Multiple commit analysis**: Correctly analyzed 4 commits since v0.10.0 baseline
 
-**Test Results**: https://github.com/aaronsb/apptio-target-process-mcp/releases/tag/v0.10.1
+**Test Results**: https://github.com/cprime-eftm/spm-mcp/releases/tag/v0.10.1
 
 ## How It Works
 

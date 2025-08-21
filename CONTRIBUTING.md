@@ -20,8 +20,8 @@ This project goes beyond simple API wrappers - we're building intelligent, conte
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/aaronsb/apptio-target-process-mcp.git
-   cd apptio-target-process-mcp
+   git clone https://github.com/cprime-eftm/spm-mcp.git
+   cd spm-mcp
    ```
 
 2. **Install dependencies**

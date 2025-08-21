@@ -26,7 +26,7 @@ The easiest way to get started is using the pre-built Docker image:
 
 1. **Pull the Docker image**:
    ```bash
-   docker pull ghcr.io/aaronsb/apptio-target-process-mcp:latest
+   docker pull ghcr.io/cprime-eftm/spm-mcp:latest
    ```
 
 2. **Run the container**:
@@ -35,7 +35,7 @@ The easiest way to get started is using the pre-built Docker image:
      -e TP_DOMAIN=your-domain.tpondemand.com \
      -e TP_USERNAME=your-username \
      -e TP_PASSWORD=your-password \
-     ghcr.io/aaronsb/apptio-target-process-mcp
+     ghcr.io/cprime-eftm/spm-mcp
    ```
 
 3. **Configure your AI assistant**:
@@ -48,7 +48,7 @@ You can run the Targetprocess MCP directly without installing it using `npx`:
 1. **Run with environment variables**:
    ```bash
    TP_DOMAIN=your-domain.tpondemand.com TP_USERNAME=your-username TP_PASSWORD=your-password \
-     npx -y https://github.com/aaronsb/apptio-target-process-mcp.git
+     npx -y https://github.com/cprime-eftm/spm-mcp.git
    ```
 
 2. **Run with a configuration file**:
@@ -61,7 +61,7 @@ You can run the Targetprocess MCP directly without installing it using `npx`:
 
    Then run:
    ```bash
-   npx -y https://github.com/aaronsb/apptio-target-process-mcp.git
+   npx -y https://github.com/cprime-eftm/spm-mcp.git
    ```
 
 For more details, see the [CLI Usage Guide](cli-usage.md).
@@ -72,8 +72,8 @@ For development or customization:
 
 1. **Clone the repository recursively**:
    ```bash
-   git clone --recursive https://github.com/aaronsb/apptio-target-process-mcp.git
-   cd apptio-target-process-mcp
+   git clone --recursive https://github.com/cprime-eftm/spm-mcp.git
+   cd spm-mcp
    ```
 
 2. **Install dependencies**:
@@ -216,7 +216,7 @@ The `server` and `logging` sections are optional.
         "TP_USERNAME",
         "-e",
         "TP_PASSWORD",
-        "ghcr.io/aaronsb/apptio-target-process-mcp:latest"
+        "ghcr.io/cprime-eftm/spm-mcp:latest"
       ],
       "env": {
         "TP_DOMAIN": "your-domain.tpondemand.com",
@@ -255,7 +255,7 @@ For more details, see the [Claude Desktop Integration Guide](claude-desktop.md).
            "TP_USERNAME",
            "-e",
            "TP_PASSWORD",
-           "ghcr.io/aaronsb/apptio-target-process-mcp:latest"
+           "ghcr.io/cprime-eftm/spm-mcp:latest"
          ],
          "env": {
            "TP_DOMAIN": "your-domain.tpondemand.com",
@@ -294,7 +294,7 @@ For more details, see the [Cline Integration Guide](cline.md).
            "TP_USERNAME",
            "-e",
            "TP_PASSWORD",
-           "ghcr.io/aaronsb/apptio-target-process-mcp:latest"
+           "ghcr.io/cprime-eftm/spm-mcp:latest"
          ],
          "env": {
            "TP_DOMAIN": "your-domain.tpondemand.com",
@@ -338,7 +338,7 @@ When building the Docker image locally, you can use these options:
   ```bash
   ./scripts/build-local.sh
   ```
-  Logs are saved to `/tmp/apptio-target-process-mcp/docker-build.log`
+  Logs are saved to `/tmp/spm-mcp/docker-build.log`
 
 - **Verbose mode**: Full build output in terminal
   ```bash

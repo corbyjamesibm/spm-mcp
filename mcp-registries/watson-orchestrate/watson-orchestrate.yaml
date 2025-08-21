@@ -46,7 +46,7 @@ authentication:
 
 deployment:
   type: "container"
-  image: "ghcr.io/aaronsb/apptio-target-process-mcp:latest"
+  image: "ghcr.io/cprime-eftm/spm-mcp:latest"
   command: ["node", "build/index.js"]
   resources:
     memory: "256Mi"
@@ -115,6 +115,6 @@ compliance:
   soc2_compliant: true
 
 support:
-  documentation: "https://github.com/aaronsb/apptio-target-process-mcp/tree/watson-orchestrate"
-  issues: "https://github.com/aaronsb/apptio-target-process-mcp/issues"
+  documentation: "https://github.com/cprime-eftm/spm-mcp/tree/watson-orchestrate"
+  issues: "https://github.com/cprime-eftm/spm-mcp/issues"
   contact: "aaron@aaronsb.com"

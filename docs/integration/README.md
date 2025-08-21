@@ -38,7 +38,7 @@ For the fastest setup:
 1. Install Docker
 2. Pull the Docker image:
    ```bash
-   docker pull ghcr.io/aaronsb/apptio-target-process-mcp:latest
+   docker pull ghcr.io/cprime-eftm/spm-mcp:latest
    ```
 3. Configure your AI assistant to use the MCP server:
    ```json
@@ -56,7 +56,7 @@ For the fastest setup:
            "TP_USERNAME",
            "-e",
            "TP_PASSWORD",
-           "ghcr.io/aaronsb/apptio-target-process-mcp:latest"
+           "ghcr.io/cprime-eftm/spm-mcp:latest"
          ],
          "env": {
            "TP_DOMAIN": "your-domain.tpondemand.com",
@@ -92,7 +92,7 @@ Here's an example of how to configure the Targetprocess MCP with Cline:
         "TP_USERNAME",
         "-e",
         "TP_PASSWORD",
-        "ghcr.io/aaronsb/apptio-target-process-mcp:latest"
+        "ghcr.io/cprime-eftm/spm-mcp:latest"
       ],
       "env": {
         "TP_DOMAIN": "your-domain.tpondemand.com",

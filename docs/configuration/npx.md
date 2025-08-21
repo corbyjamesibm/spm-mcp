@@ -1026,8 +1026,8 @@ After successfully configuring NPX deployment:
 ## Support and Resources
 
 - **Package Information**: [npm registry page](https://www.npmjs.com/package/@aaronsb/targetprocess-mcp)
-- **Source Code**: [GitHub repository](https://github.com/aaronsb/apptio-target-process-mcp)
-- **Issues**: Report bugs at [GitHub Issues](https://github.com/aaronsb/apptio-target-process-mcp/issues)
+- **Source Code**: [GitHub repository](https://github.com/cprime-eftm/spm-mcp)
+- **Issues**: Report bugs at [GitHub Issues](https://github.com/cprime-eftm/spm-mcp/issues)
 - **Documentation**: Browse `/docs` directory for comprehensive guides
 
 ---
