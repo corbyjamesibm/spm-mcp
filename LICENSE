@@ -1,21 +1,171 @@
-MIT License
+CPRIME MCP SERVER
+LICENSE AGREEMENT
 
-Copyright (c) 2025 Aaron Bockelie
+This License Agreement (“License”) is effective as of the Effective Date and is entered into by Licensor and Licensee
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Licensor
+Full legal name: 
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+State of Incorporation: 
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Postal address for legal notices: 
+
+
+
+Contact & Email address for legal notices: 
+
+
+Cprime, Inc
+
+California
+
+8000 Regency Pkwy, 
+Suite 675, Cary, NC 27518  
+
+legal@cprime.com 
+Licensee
+Full legal name: 
+
+State of Incorporation: 
+
+Postal address for legal notices: 
+
+
+Contact & Email address for legal notices:
+
+
+Effective Date
+The date this License is signed by Cprime
+
+
+Term
+This License will start on the Effective Date and continue until terminated
+
+
+Fees
+
+
+[insert]
+
+
+
+Definitions 
+
+Definitions
+
+“Confidential Information” means information that one party (or affiliate) discloses to the other party under this License, and that is marked as confidential or would normally be considered confidential information under the circumstances. It does not include information that is independent developed by the recipient, is rightfully given to the recipient by a third party without confidentiality obligations, or becomes public through no fault of the recipient.
+
+“Intellectual Property” or “IP” means anything protectable by an Intellectual Property Right.
+
+“Intellectual Property Rights” means all patent rights, copyrights, trademark rights, rights in trade secrets (if any), design rights, database rights, domain name rights, moral rights, and any other intellectual property rights (registered or unregistered) throughout the world.
+
+“Licensed Software” means [code written to create a custom MCP server that allows an AI model to access data in Targetprocess] owned by the Licensor and delivered to the Licensee by the Licensor pursuant to this License.
+
+In this License, (A) the term "includes" (or any similar term) means "includes without limitation"; and (B) headings are for convenience and do not form part of this License or otherwise affect the interpretation of this License’ (C) the singular includes the plural and vice versa.
+
+
+Grant of license
+
+The Licensor grants to the Licensee a non-exclusive, world-wide, non-transferable, royalty free licence to use the Licensed Software during the Term solely in for the purpose of, and only to the extent needed for: 
+Licensee to use the Licensed Software to operate Targetprocess for Licensee clients [What can IBM do with the licence? Is it only for internal use? What about clients? Can they sub-licence it to its related companies and clients?]
+
+The Licensee must not:
+use the Licensed Software for any purpose or in any manner other than as set out in paragraph (a);
+use the Licensed Software in any way that could damage the reputation of the Licensor or the goodwill or other rights associated with the Licensed Software;
+permit any third party to use the Licensed Software other than as set out in paragraph (b);
+permit any person to link to any page containing any part of the Licensed Software  without the Licensor's written consent;
+reproduce, make error corrections to or otherwise modify or adapt the Licensed Software or create any derivative works based upon the Software; or
+de-compile, disassemble or otherwise reverse engineer the Licensed Software or permit any third party to do so; or
+modify or remove any copyright or proprietary notices on the Licensed Software.
+
+
+The Licensor will share the Licensed Software with the Licensee on the Effective Date.
+
+
+Intellectual Property Rights
+
+Nothing in this License constitutes a transfer of any Intellectual Property Rights.
+The Licensee acknowledges that the Licensor owns all Intellectual Property Rights in the Licensed Software; and will not directly or indirectly do anything that would or might invalidate or put in dispute the Licensor's title in the Licensed Software.
+If any person makes any claim alleging that any of the Licensed Software (or use of any of the Licensed Software) infringes any Intellectual Property Rights or Moral Rights of any person, the Licensee must:
+promptly notify the Licensor in writing;
+not make any admissions or take any action in relation to the claim without the Licensor's written consent;
+permit the Licensor control over any and all investigations, negotiations, settlement and dispute resolution proceedings relating to the claim; and
+cooperate with, assist and act at all times in accordance with the reasonable instructions of the Licensor in relation to the claim and any consequent investigations, negotiations, settlement and dispute resolution proceedings.
+
+Payment
+
+The Licensee must pay the Licensor the Fees. Fees are exclusive of any taxes, duties, or other similar charges.
+
+
+Confidentiality
+
+The recipient must not, without the prior written consent of the other, use or disclose the other party's Confidential Information unless expressly permitted by this License or required to do so by law or any regulatory authority. A party may:
+use the Confidential Information of the other party solely for the purposes of complying with its obligations and exercising its rights under this License; and
+disclose the Confidential Information to its personnel or advisers to the extent necessary for them to know the information for purposes related to this License, but only if reasonable steps are taken to ensure that the confidentiality of the information is retained.
+Each party must implement and maintain effective security measures to prevent unauthorised use and disclosure of the other party's Confidential Information while it is in the receiving party's possession or control.
+Each party must return, or at the other party's option destroy, all Confidential Information of the disclosing party in the receiving party's possession or control, on the earlier of the Licensor's request or on termination of this License for any reason.
+
+Limitations of Liability
+
+IN THIS SECTION (LIMITATIONS OF LIABILITY), “LIABILITY” MEANS ANY LIABILITY, WHETHER UNDER CONTRACT, TORT, OR OTHERWISE, INCLUDING FOR NEGLIGENCE. 
+SUBJECT TO CLAUSE 9(c):
+NEITHER PARTY WILL HAVE ANY LIABILITY ARISING OUT OF OR RELATING TO THIS LICENSE FOR:
+THE OTHER PARTY’S LOST REVENUES;
+INDIRECT, SPECIAL, INCIDENTAL OR CONSEQUENTIAL LOSSES (WHETHER OR NOT FORESEEABLE OR CONTEMPLATED BY THE PARTIES AT THE EFFECTIVE DATE); OR
+EXEMPLARY OR PUNITIVE DAMAGES; AND
+LISENSOR’S LIABILITY ARISING OUT OF OR RELATING TO THIS LICENSE WILL NOT EXCEED THE FEES PAYABLE UNDER THIS LICENSE.
+NOTHING IN THIS LICENSE EXCLUDES OR LIMITS EITHER PARTY’S LIABILITY FOR:
+DEATH OR PERSONAL INJURY RESULTING FROM ITS NEGLIGENCE OR THE NEGLIGENCE OF ITS PERSONNEL;
+MATTERS FOR WHICH LIABILITY CANNOT BE EXCLUDED OR LIMITED UNDER APPLICABLE LAW.
+
+Termination
+
+Either party may termination this License upon providing the other party with 30 days written notice. 
+A party may terminate this License with immediate written notice to the other if the other party is in material breach of this License and fails to cure that breach within 5 days after receiving written notice from the first party identifying the breach.
+If this License is terminated or expires for any reason, then, in addition and without prejudice to any other rights or remedies available the Licensee's right to use the Licensed Software immediately ceases and the licenses granted under this License terminate.
+
+General
+
+All notices of termination or breach must be in writing, and addressed to the other party’s legal department. All other notices must be in writing, and addressed to the other party’s primary contact. Notice can be by email and will be treated as given on receipt, as verified by written or automated receipt or by electronic log (as applicable).
+Licensee may not assign or transfer its rights or obligations under this License, and any attempt to do so is void. Licensor may assign or transfer any of its rights or obligations under this Licensor to an affiliate.
+Neither party will be liable for failure or delay in performance to the extent caused by circumstances beyond its reasonable control (“Force Majeure”).
+The Licensee must permit the Licensor (or its nominated auditor) to audit the records and premises of the Licensee at any time during the Term and for 3 years following the end of the Term, on at least 5 days written notice, for the purpose of confirming the Licensee's compliance with this License.
+The parties may execute this Agreement using electronic signatures, electronic copies, and counterparts.
+This Agreement states all the terms agreed between the parties and supersedes all other agreements on this subject matter.
+Any amendment must be in writing, signed by both parties, and expressly state that it is amending this License.
+This License is governed by the laws of the State of North Carolina and each party submits to the jurisdiction of the courts of the Superior Court of Wake County and/or the United States District Court for the Eastern District of North Carolina.
+
+
+
+Signed by the parties’ authorized representatives on the dates below.
+
+
+Cprime, Inc:
+
+_________________________________________
+Signature
+
+_________________________________________
+Name
+
+_________________________________________
+Title
+
+_________________________________________
+Date
+
+
+Licensee:
+
+_________________________________________
+Signature
+
+_________________________________________
+Name
+
+_________________________________________
+Title
+
+_________________________________________
+Date
+
