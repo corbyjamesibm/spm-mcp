@@ -102,8 +102,14 @@ export class SearchTool {
 
       // Process search presets if used
       let processedWhere = where;
-      if (where && where.startsWith('searchPresets.')) {
-        const presetName = where.replace('searchPresets.', '') as keyof typeof searchPresets;
+      
+      // Strip outer quotes if present (some LLMs wrap the where clause in quotes)
+      if (processedWhere && processedWhere.startsWith('"') && processedWhere.endsWith('"')) {
+        processedWhere = processedWhere.slice(1, -1);
+      }
+      
+      if (processedWhere && processedWhere.startsWith('searchPresets.')) {
+        const presetName = processedWhere.replace('searchPresets.', '') as keyof typeof searchPresets;
         if (presetName in searchPresets) {
           processedWhere = searchPresets[presetName];
           
