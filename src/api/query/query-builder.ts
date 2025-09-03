@@ -215,10 +215,16 @@ export class QueryBuilder {
     // Remove any existing quotes
     const unquoted = strValue.replace(/^['"]|['"]$/g, '');
 
-    // Escape single quotes by doubling them
+    // Check if the value is numeric (including floats)
+    if (/^\d+(\.\d+)?$/.test(unquoted)) {
+      // Return numeric values without quotes
+      return unquoted;
+    }
+
+    // Escape single quotes by doubling them for string values
     const escaped = unquoted.replace(/'/g, "''");
 
-    // Always wrap in single quotes as per TargetProcess API requirements
+    // Wrap string values in single quotes as per TargetProcess API requirements
     return `'${escaped}'`;
   }
 
@@ -240,9 +246,9 @@ export class QueryBuilder {
    */
   private validateWhereClause(where: string): string {
     try {
-      // Handle empty/null cases
+      // Handle empty/null cases - return empty string instead of throwing
       if (!where || !where.trim()) {
-        throw new McpError(ErrorCode.InvalidRequest, 'Empty where clause');
+        return '';
       }
 
       // Split on 'and' while preserving quoted strings
@@ -275,27 +281,43 @@ export class QueryBuilder {
       conditions.push(currentCondition.trim());
 
       return conditions.map(condition => {
+        // Remove outer parentheses if they exist
+        const trimmedCondition = condition.replace(/^\s*\((.*)\)\s*$/, '$1').trim();
+        
         // Handle null checks
-        if (/\bis\s+null\b/i.test(condition)) {
-          const field = condition.split(/\bis\s+null\b/i)[0].trim();
+        if (/\bis\s+null\b/i.test(trimmedCondition)) {
+          const field = trimmedCondition.split(/\bis\s+null\b/i)[0].trim();
           return `${this.formatWhereField(field)} is null`;
         }
-        if (/\bis\s+not\s+null\b/i.test(condition)) {
-          const field = condition.split(/\bis\s+not\s+null\b/i)[0].trim();
+        if (/\bis\s+not\s+null\b/i.test(trimmedCondition)) {
+          const field = trimmedCondition.split(/\bis\s+not\s+null\b/i)[0].trim();
           return `${this.formatWhereField(field)} is not null`;
         }
 
         // Match field and operator while preserving quoted values
-        const match = condition.match(/^([^\s]+)\s+(eq|ne|gt|gte|lt|lte|in|contains|not\s+contains)\s+(.+)$/i);
+        // Support both TargetProcess operators (eq, ne, etc.) and SQL-style operators (=, !=, etc.)
+        const match = trimmedCondition.match(/^([^\s]+)\s+(eq|ne|gt|gte|lt|lte|in|contains|not\s+contains|=|!=|<>|>|>=|<|<=)\s+(.+)$/i);
         if (!match) {
-          throw new McpError(ErrorCode.InvalidRequest, `Invalid condition format: ${condition}`);
+          throw new McpError(ErrorCode.InvalidRequest, `Invalid condition format: ${trimmedCondition}. Use operators: eq, ne, gt, lt, gte, lte, in, contains, or their symbols (=, !=, >, <, >=, <=)`);
         }
 
         const [, field, operator, value] = match;
         const formattedField = this.formatWhereField(field);
         const formattedValue = this.formatWhereValue(value.trim());
 
-        return `${formattedField} ${operator.toLowerCase()} ${formattedValue}`;
+        // Convert SQL-style operators to TargetProcess operators
+        const operatorMap: Record<string, string> = {
+          '=': 'eq',
+          '!=': 'ne',
+          '<>': 'ne',
+          '>': 'gt',
+          '>=': 'gte',
+          '<': 'lt',
+          '<=': 'lte'
+        };
+
+        const targetProcessOperator = operatorMap[operator.toLowerCase()] || operator.toLowerCase();
+        return `${formattedField} ${targetProcessOperator} ${formattedValue}`;
       }).join(' and ');
     } catch (error) {
       if (error instanceof McpError) throw error;

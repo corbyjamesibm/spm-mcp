@@ -207,14 +207,15 @@ Combine multiple conditions for precise filtering:
 
 ### Available Operators
 
-Targetprocess supports a variety of operators:
+The MCP server supports both Target Process operators and SQL-style operators for improved compatibility:
 
-- **eq**: Equal
-- **ne**: Not Equal
-- **gt**: Greater Than
-- **lt**: Less Than
-- **ge**: Greater Than or Equal
-- **le**: Less Than or Equal
+#### Standard Operators
+- **eq** or **=**: Equal
+- **ne** or **!=**: Not Equal  
+- **gt** or **>**: Greater Than
+- **lt** or **<**: Less Than
+- **gte** or **>=**: Greater Than or Equal
+- **lte** or **<=**: Less Than or Equal
 - **contains**: Contains substring
 - **startswith**: Starts with substring
 - **endswith**: Ends with substring
@@ -225,14 +226,34 @@ Targetprocess supports a variety of operators:
 - **is null**: Is null
 - **is not null**: Is not null
 
+#### Smart Value Handling
+The MCP server automatically detects value types:
+- **Numeric values**: Sent without quotes (e.g., `Project.Id = 49105`)
+- **String values**: Automatically wrapped in quotes (e.g., `EntityState.Name = 'Open'`)
+- **Parentheses**: Optional for grouping, automatically handled
+
 Examples:
 
 ```json
-// Using gt/lt operators
+// Using traditional Target Process operators
 {
   "type": "UserStory",
   "where": "Effort gt 5 and Effort lt 13",
   "include": ["Project", "Team"]
+}
+
+// Using SQL-style operators (automatically converted)
+{
+  "type": "UserStory",
+  "where": "Project.Id = 49105 and EntityState.Name != 'Done'",
+  "include": ["Project", "Team"]
+}
+
+// Mixed syntax with smart value handling
+{
+  "type": "Bug",
+  "where": "(Priority.Name = 'High') and (Project.Id = 123)",
+  "include": ["Project", "AssignedUser"]
 }
 
 // Using in operator
